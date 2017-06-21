@@ -1,3 +1,4 @@
+```
 kdflint@kdflint-ThinkPad:~/tmp-projects/alliance-community$ vagrant up
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Checking if box 'ubuntu/trusty32' is up to date...
@@ -33,3 +34,4 @@ Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Machine already provisioned. Run `vagrant provision` or use the `--provision`
 ==> default: flag to force provisioning. Provisioners marked to run always will still run.
 kdflint@kdflint-ThinkPad:~/tmp-projects/alliance-community$ 
+```
