@@ -1,4 +1,4 @@
-Good `vagrant up` command output - first time execution for fresh project installation.
+Example of good `vagrant up` command output on first time execution for fresh project installation.
 
 ```
 kdflint@kdflint-ThinkPad:~/alliance-install-test/alliance-community$ vagrant up
