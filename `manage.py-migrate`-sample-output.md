@@ -1,3 +1,4 @@
+```
 vagrant@vagrant-ubuntu-trusty-32:~$ python /vagrant/alliance/manage.py migrate
 Found a local_settings.py file. OVERRIDING ALL THE THINGS!
 Operations to perform:
@@ -38,3 +39,4 @@ Running migrations:
   Applying social_auth.0004_auto_20160423_0400... OK
   Applying social_auth.0005_auto_20160727_2333... OK
 vagrant@vagrant-ubuntu-trusty-32:~$ 
+```
